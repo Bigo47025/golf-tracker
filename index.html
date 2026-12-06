@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Golf Score Tracker</title>
+  <meta name="description" content="Keep golf scores hole by hole on your phone, then review history, stats, and an unofficial handicap estimate. Rounds stay in this browser.">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,600;0,9..40,700;1,9..40,400&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap bar">
+      <div>
+        <p class="eyebrow">Keep score on the course</p>
+        <h1>Golf Score Tracker</h1>
+      </div>
+      <p class="live-pill" id="header-status"></p>
+    </div>
+  </header>
+
+  <nav class="tabs wrap" aria-label="App sections">
+    <button type="button" class="on" data-view="home" id="tab-home">Home</button>
+    <button type="button" data-view="new" id="tab-new">New round</button>
+    <button type="button" data-view="history" id="tab-history">History</button>
+    <button type="button" data-view="stats" id="tab-stats">Stats</button>
+    <button type="button" data-view="data" id="tab-data">Data</button>
+  </nav>
+
+  <main class="wrap">
+    <section id="view-home" class="view on"></section>
+    <section id="view-new" class="view" hidden></section>
+    <section id="view-play" class="view" hidden></section>
+    <section id="view-scorecard" class="view" hidden></section>
+    <section id="view-history" class="view" hidden></section>
+    <section id="view-stats" class="view" hidden></section>
+    <section id="view-data" class="view" hidden></section>
+  </main>
+
+  <footer class="wrap foot">
+    <p>Rounds are saved only in this browser (local storage). Nothing is uploaded. Sample courses are invented and are not real venues. The handicap figure is an unofficial estimate, not an official index. <a href="https://github.com/Bigo47025/golf-tracker">Source code</a> · MIT license.</p>
+  </footer>
+
+  <script src="courses.js"></script>
+  <script src="stats.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
