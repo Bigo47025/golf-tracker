@@ -1,6 +1,6 @@
 const assert = require("assert");
-const { COURSES, totalYards } = require("../courses.js");
-const S = require("../stats.js");
+const { COURSES, totalYards } = require("../assets/js/courses.js");
+const S = require("../assets/js/stats.js");
 
 COURSES.forEach((c) => {
   const par = c.holesData.reduce((s, h) => s + h.par, 0);
