@@ -234,3 +234,9 @@ textarea { min-height: 120px; resize: vertical; }
   .stepper { grid-template-columns: 64px 1fr 64px; }
   .stepper button { height: 64px; }
 }
+
+/* Home empty state: what the app tracks, before the first round */
+.home-intro { list-style: none; padding: 0; margin: 1.4rem 0 0.4rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 0.75rem; }
+.home-intro li { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 1rem 1.05rem 1.1rem; border-top: 3px solid var(--gold); }
+.home-intro strong { display: block; font-family: Fraunces, Georgia, serif; font-size: 1.15rem; margin-bottom: 0.3rem; }
+.home-intro span { display: block; color: var(--muted); font-size: 0.92rem; line-height: 1.5; }

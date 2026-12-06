@@ -261,7 +261,12 @@
       html += metric("Unofficial hc", summary.handicap.index != null ? summary.handicap.index : "—");
       html += "</div>";
     } else {
-      html += '<p class="muted">Start a round on one of the sample courses, or build a custom 9 or 18. Your scores stay on this device.</p>';
+      html += '<p class="muted">Start a round on one of the sample courses, or build a custom 9 or 18. Your scores stay on this device.</p>' +
+        '<ul class="home-intro">' +
+        '<li><strong>On the course</strong><span>Strokes, putts, fairways and greens in regulation, with big buttons and a live score versus par.</span></li>' +
+        '<li><strong>Scorecard and history</strong><span>A classic out and in card for every round, saved in this browser.</span></li>' +
+        '<li><strong>Stats</strong><span>Scoring average, putts, FIR and GIR, your score mix and an unofficial handicap estimate.</span></li>' +
+        '</ul>';
     }
     if (done.length && !active.length) {
       html += "<h2>Recent</h2><div class=\"history-list\">" + done.slice(0, 4).map(roundRow).join("") + "</div>";
